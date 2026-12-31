@@ -576,12 +576,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Ready to Depart",
+        "fa": "آماده پرواز"
       },
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+        "fa": "آماده پرواز"
       },
       "gate": null,
       "check_in_text": "2-3",
@@ -636,6 +636,31 @@
               {
                 "en": null,
                 "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:31:32+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Ready to Depart",
+                "fa": "آماده پرواز"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "آماده پرواز"
               }
             ]
           }
