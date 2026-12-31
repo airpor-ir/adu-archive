@@ -13,15 +13,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T09:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T09:38:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست09:38 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +32,44 @@
       "first_seen": "2026-12-30T20:45:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:52:11+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T09:38:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست09:38 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRM1098": {
       "flight_number": "IRM1098",
@@ -116,7 +156,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "2-3",
@@ -157,6 +197,21 @@
             "check_in_text": [
               null,
               "2-3"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T09:52:11+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
             ]
           }
         }
