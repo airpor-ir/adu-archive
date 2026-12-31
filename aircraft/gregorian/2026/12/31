@@ -1,0 +1,28 @@
+{
+  "arrivals": {
+    "IRM4536": {
+      "flight_number": "IRM4536",
+      "registration": "EP-MET",
+      "type": null,
+      "icao24": "7334b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRM4537": {
+      "flight_number": "IRM4537",
+      "registration": "EP-MET",
+      "type": null,
+      "icao24": "7334b4",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

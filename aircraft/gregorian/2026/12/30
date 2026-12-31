@@ -1,0 +1,50 @@
+{
+  "arrivals": {
+    "IRM4536": {
+      "flight_number": "IRM4536",
+      "registration": "EP-MOR",
+      "type": null,
+      "icao24": "7335f2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1026": {
+      "flight_number": "IRM1026",
+      "registration": "EP-MOR",
+      "type": null,
+      "icao24": "7335f2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRM4537": {
+      "flight_number": "IRM4537",
+      "registration": "EP-MOR",
+      "type": null,
+      "icao24": "7335f2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1027": {
+      "flight_number": "IRM1027",
+      "registration": "EP-MOR",
+      "type": null,
+      "icao24": "7335f2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
