@@ -61,8 +61,8 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T23:01:37+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T00:01:34+03:30",
+      "gone_at": "2027-01-02T02:01:42+03:30",
       "history": [
         {
           "at": "2027-01-01T18:21:32+03:30",
@@ -166,8 +166,8 @@
       "board_registration": null,
       "board_aircraft": "RJ100",
       "first_seen": "2027-01-01T01:21:50+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-02T00:01:34+03:30",
+      "gone_at": "2027-01-02T02:01:42+03:30",
       "history": [
         {
           "at": "2027-01-01T18:21:32+03:30",
