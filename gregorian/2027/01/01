@@ -44,15 +44,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T17:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T16:50:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست16:50 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -60,7 +63,44 @@
       "first_seen": "2026-12-31T23:01:37+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T18:21:32+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T16:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست16:50 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     }
   },
   "departures": {
@@ -110,25 +150,59 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T18:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T18:00:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد18:00"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "2-3",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "RJ100",
       "first_seen": "2027-01-01T01:21:50+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T18:21:32+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T18:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد18:00"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "2-3"
+            ]
+          }
+        }
+      ]
     }
   }
 }
