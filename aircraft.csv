@@ -1,0 +1,11 @@
+direction,id,date,flight_number,registration,aircraft_type,icao24,tracked_from,tracked_to,sources
+arrivals,IRM4536,2026-12-30,IRM4536,EP-MOR,,7335f2,,,board THR
+arrivals,IRM1026,2026-12-30,IRM1026,EP-MOR,,7335f2,,,board THR
+departures,IRM4537,2026-12-30,IRM4537,EP-MOR,,7335f2,,,board THR
+departures,IRM1027,2026-12-30,IRM1027,EP-MOR,,7335f2,,,board THR
+arrivals,IRM4536,2026-12-31,IRM4536,EP-MET,,7334b4,,,board THR
+arrivals,IRM1026,2026-12-31,IRM1026,EP-MET,,7334b4,,,board THR
+departures,IRM4537,2026-12-31,IRM4537,EP-MET,,7334b4,,,board THR
+departures,IRM1027,2026-12-31,IRM1027,EP-MET,,7334b4,,,board THR
+arrivals,IRM1026,2027-01-01,IRM1026,EP-MOH,,7335e8,,,board THR
+departures,IRM1027,2027-01-01,IRM1027,EP-MOH,,7335e8,,,board THR
